@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+paho-mqtt
+scikit-learn
+pandas
+numpy
