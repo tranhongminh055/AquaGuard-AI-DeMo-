@@ -152,7 +152,7 @@ Nếu bạn muốn build thành App Mobile (APK):
 
 ---
 
-###  Lưu ý Quan trọng cho Nhóm phát triển
+###  Lưu ý Quan trọng
 *   Tuyệt đối **không chạy 2 tiến trình AI Service (`uvicorn main:app`) cùng lúc**. Do sử dụng chung kênh MQTT, việc chạy 2 tiến trình sẽ gây ra lỗi "Tiến trình ma" (Ghost Process) khiến lệnh Còi báo động Bật/Tắt chập chờn liên tục.
 *   Các file `.env`, `node_modules`, `venv`, `build` đã được ignore để giữ cho Source Code Git gọn nhẹ. Khi clone về máy mới **BẮT BUỘC** phải chạy lệnh `npm install` và `pip install` lại từ đầu.
 
