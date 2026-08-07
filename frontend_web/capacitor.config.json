@@ -1,9 +1,0 @@
-{
-  "appId": "com.aquaguard.app",
-  "appName": "AquaGuard",
-  "webDir": "dist",
-  "server": {
-    "androidScheme": "http",
-    "cleartext": true
-  }
-}
