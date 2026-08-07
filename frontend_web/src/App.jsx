@@ -115,6 +115,13 @@ function App() {
     fetchEval();
   }, []);
 
+  // Audio Alarm Trigger for Mobile/Web Speaker
+  useEffect(() => {
+    if (aiResult?.risk_level === 'DANGER' || aiResult?.risk_level === 'EMERGENCY') {
+      playBuzzerBeep(3); // Beep 3 times per API fetch (every 1.5s)
+    }
+  }, [aiResult]);
+
   const handleManualSubmit = async (e) => {
     e.preventDefault();
     if (!currentData) return;

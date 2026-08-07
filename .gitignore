@@ -7,3 +7,5 @@ dist/
 .vscode/
 tools/
 build/
+.gradle/
+local.properties
