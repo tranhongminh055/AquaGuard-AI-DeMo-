@@ -1,4 +1,4 @@
-# 🌊 AquaGuard AI DeMo
+#  AquaGuard AI DeMo
 
 **AquaGuard AI DeMo** là một hệ thống toàn diện tích hợp **Internet of Things (IoT)** và **Trí tuệ nhân tạo (AI)** nhằm mục đích giám sát, dự báo chất lượng nước và cảnh báo sớm rủi ro sức khỏe trong nuôi trồng thủy sản nước ngọt (Đặc biệt tối ưu hóa cho mô hình nuôi **Cá Lóc - Snakehead fish**).
 
@@ -6,7 +6,7 @@ Dự án này là Đồ án/Nghiên cứu Cấp cao (Capstone Project) bao gồm
 
 ---
 
-## 🌟 Tổng quan Kiến trúc Hệ thống
+##  Tổng quan Kiến trúc Hệ thống
 
 Hệ thống được chia làm 4 module chính chạy độc lập nhưng đồng bộ dữ liệu Real-time với nhau:
 
@@ -17,7 +17,7 @@ Hệ thống được chia làm 4 module chính chạy độc lập nhưng đồ
 
 ---
 
-## 🛠️ Công nghệ, Ngôn ngữ & Thư viện sử dụng
+##  Công nghệ, Ngôn ngữ & Thư viện sử dụng
 
 ### 1. Phân hệ IoT (ESP32 Simulator)
 *   **Ngôn ngữ:** C++ (Arduino Core).
@@ -66,7 +66,7 @@ Hệ thống được chia làm 4 module chính chạy độc lập nhưng đồ
 
 ---
 
-## 🚀 Hướng dẫn Cài đặt & Chạy Dự án (Step-by-Step)
+##  Hướng dẫn Cài đặt & Chạy Dự án (Step-by-Step)
 
 Để dự án chạy mượt mà, **PHẢI** khởi động các dịch vụ theo đúng thứ tự dưới đây:
 
@@ -130,7 +130,7 @@ Dịch vụ này là trái tim của hệ thống, xử lý MQTT và Model.
    ```
    *(Truy cập `http://localhost:5173` để xem Dashboard)*
 
-### 📱 Mở rộng: Chạy trên Giả lập Android (LDPlayer / Android Studio)
+###  Mở rộng: Chạy trên Giả lập Android (LDPlayer / Android Studio)
 Nếu bạn muốn build thành App Mobile (APK):
 1. Đảm bảo đã chạy Web. Sau đó Build code Web:
    ```bash
@@ -152,8 +152,8 @@ Nếu bạn muốn build thành App Mobile (APK):
 
 ---
 
-### 🚨 Lưu ý Quan trọng cho Nhóm phát triển
+###  Lưu ý Quan trọng cho Nhóm phát triển
 *   Tuyệt đối **không chạy 2 tiến trình AI Service (`uvicorn main:app`) cùng lúc**. Do sử dụng chung kênh MQTT, việc chạy 2 tiến trình sẽ gây ra lỗi "Tiến trình ma" (Ghost Process) khiến lệnh Còi báo động Bật/Tắt chập chờn liên tục.
 *   Các file `.env`, `node_modules`, `venv`, `build` đã được ignore để giữ cho Source Code Git gọn nhẹ. Khi clone về máy mới **BẮT BUỘC** phải chạy lệnh `npm install` và `pip install` lại từ đầu.
 
-> Phát triển bởi Đội ngũ Nghiên cứu AquaGuard. 🐟💧
+
